@@ -50,9 +50,9 @@ public class PvpCross implements ClientModInitializer {
         if (mc.hitResult instanceof EntityHitResult hit && hit.getEntity() instanceof Player) {
             for (int sx = -1; sx <= 1; sx += 2) {
                 for (int sy = -1; sy <= 1; sy += 2) {
-                    pixel(g, x + 3 * sx, y + 3 * sy);
-                    pixel(g, x + 2 * sx, y + 3 * sy);
-                    pixel(g, x + 3 * sx, y + 2 * sy);
+                    pixel(g, x + 4 * sx, y + 4 * sy);
+                    pixel(g, x + 3 * sx, y + 4 * sy);
+                    pixel(g, x + 4 * sx, y + 3 * sy);
                 }
             }
         }
